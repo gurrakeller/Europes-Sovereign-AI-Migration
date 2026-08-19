@@ -24,7 +24,7 @@ Key areas evaluated in this blueprint:
 
 ---
 
-## 📄 Repository Files
+## Repository Files
 
 * [`README.md`](README.md) — Comprehensive technical reference guide and architectural translation documentation.
 * [`Europes-Sovereign-AI-Migration.pdf`](Europes-Sovereign-AI-Migration.pdf) — Complete whitepaper publication (7 pages).
